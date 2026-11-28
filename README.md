@@ -2,6 +2,9 @@
 
 一个单文件 Tampermonkey / ScriptCat 脚本：`deepseek-katex-fix.user.js`
 
+> **一键安装**：<https://raw.githubusercontent.com/CLR0512/deepseek-katex-fix/main/deepseek-katex-fix.user.js>
+> （装了 Tampermonkey / ScriptCat 的浏览器打开这个链接会直接弹出安装页）
+
 作用：把 DeepSeek 网页版聊天里**没渲染出来的 LaTeX 公式**就地补渲染成 KaTeX，不改服务端内容，不影响复制提问。
 
 ---
@@ -52,6 +55,10 @@ DeepSeek 的 Markdown 解析器在流式输出时，把块公式的定界符 `\[
 明确不碰：`pre` / `code` 代码块、已渲染的 `.katex-html` / `.katex-mathml`、输入框与 `contenteditable`、脚本自己插入的节点（`data-dsktx`）。
 
 ## 四、安装
+
+**最快方式**：浏览器已装 Tampermonkey / ScriptCat 时，直接打开上面的 raw 链接，会自动弹出安装页，点「安装」即可。
+
+手动方式：
 
 1. 浏览器安装 [Tampermonkey](https://www.tampermonkey.net/) 或 ScriptCat
 2. 点击扩展图标 → 新建脚本 → 粘贴 `deepseek-katex-fix.user.js` 全文 → `Ctrl+S`
